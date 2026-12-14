@@ -1,0 +1,206 @@
+Place_Id,Place_Name,City,Category,Rating,Time_Minutes,Value
+1,Monumen Nasional,Jakarta,Budaya,4.6,15,46
+2,Kota Tua,Jakarta,Budaya,4.6,90,46
+3,Dunia Fantasi,Jakarta,Taman Hiburan,4.6,360,46
+5,Atlantis Water Adventure,Jakarta,Taman Hiburan,4.5,60,45
+6,Taman Impian Jaya Ancol,Jakarta,Taman Hiburan,4.5,10,45
+15,Pasar Seni,Jakarta,Pusat Perbelanjaan,4.4,90,44
+19,Kidzania,Jakarta,Taman Hiburan,4.6,300,46
+20,Museum Taman Prasasti,Jakarta,Budaya,4.5,90,45
+21,Museum Wayang,Jakarta,Budaya,4.5,150,45
+25,Pasar Tanah Abang,Jakarta,Pusat Perbelanjaan,4.0,45,40
+26,Pecinan Glodok,Jakarta,Pusat Perbelanjaan,4.3,20,43
+27,Sea World,Jakarta,Taman Hiburan,4.5,180,45
+34,Pasar Taman Puring,Jakarta,Pusat Perbelanjaan,4.4,60,44
+35,Grand Indonesia Mall,Jakarta,Pusat Perbelanjaan,4.7,120,47
+36,Skyrink - Mall Taman Anggrek,Jakarta,Taman Hiburan,4.5,180,45
+39,Museum Macan (Modern and Contemporary Art in Nusantara),Jakarta,Budaya,4.5,120,45
+41,Museum Bahari Jakarta,Jakarta,Budaya,4.4,120,44
+43,The Escape Hunt,Jakarta,Taman Hiburan,4.4,120,44
+44,Monumen Selamat Datang,Jakarta,Budaya,4.7,15,47
+49,Galeri Indonesia Kaya,Jakarta,Budaya,4.8,90,48
+51,Jakarta Planetarium,Jakarta,Taman Hiburan,4.1,120,41
+53,Rumah Sipitung,Jakarta,Budaya,4.5,90,45
+58,Taman Ayodya,Jakarta,Taman Hiburan,4.4,45,44
+60,Museum Tekstil,Jakarta,Budaya,4.5,45,45
+63,Museum Kebangkitan Nasional,Jakarta,Budaya,4.7,45,47
+64,Museum Sasmita Loka Ahmad Yani,Jakarta,Budaya,4.7,45,47
+65,Museum Basoeki Abdullah,Jakarta,Budaya,4.6,90,46
+66,Museum Layang-layang,Jakarta,Budaya,4.5,90,45
+67,Margasatwa Muara Angke,Jakarta,Cagar Alam,4.2,15,42
+68,Pasar Petak Sembilan,Jakarta,Pusat Perbelanjaan,4.4,45,44
+70,Perpustakaan Nasional,Jakarta,Budaya,4.7,240,47
+74,Museum Tengah Kebun,Jakarta,Budaya,4.6,120,46
+77,Taman Hutan Tebet,Jakarta,Taman Hiburan,4.4,60,44
+79,Taman Spathodea,Jakarta,Taman Hiburan,4.6,30,46
+80,Plaza Indonesia,Jakarta,Pusat Perbelanjaan,4.7,120,47
+81,Mall Thamrin City,Jakarta,Pusat Perbelanjaan,4.4,60,44
+82,Museum Satria Mandala,Jakarta,Budaya,4.5,150,45
+85,Taman Pintar Yogyakarta,Yogyakarta,Taman Hiburan,4.5,120,45
+87,Sindu Kusuma Edupark (SKE),Yogyakarta,Taman Hiburan,4.2,120,42
+88,Museum Benteng Vredeburg Yogyakarta,Yogyakarta,Budaya,4.6,120,46
+91,Situs Warungboto,Yogyakarta,Taman Hiburan,4.4,60,44
+92,Nol Kilometer Jl.Malioboro,Yogyakarta,Taman Hiburan,4.7,45,47
+96,Alun Alun Selatan Yogyakarta,Yogyakarta,Taman Hiburan,4.6,60,46
+97,Monumen Yogya Kembali,Yogyakarta,Budaya,4.5,30,45
+98,Taman Pelangi Yogyakarta,Yogyakarta,Taman Hiburan,4.3,60,43
+100,Taman Budaya Yogyakarta,Yogyakarta,Budaya,4.5,210,45
+102,Monumen Batik Yogyakarta,Yogyakarta,Budaya,4.5,15,45
+103,Tugu Pal Putih Jogja,Yogyakarta,Taman Hiburan,4.7,15,47
+105,Candi Donotirto,Yogyakarta,Budaya,4.4,25,44
+112,Bukit Bintang Yogyakarta,Yogyakarta,Taman Hiburan,4.5,90,45
+116,Jurang Tembelan Kanigoro,Yogyakarta,Taman Hiburan,4.5,45,45
+117,The World Landmarks - Merapi Park Yogyakarta,Yogyakarta,Taman Hiburan,4.2,90,42
+118,Museum Sonobudoyo Unit I,Yogyakarta,Budaya,4.6,120,46
+119,Lava Bantal,Yogyakarta,Budaya,4.4,30,44
+120,Bukit Panguk Kediwung,Yogyakarta,Budaya,4.5,90,45
+122,Watu Goyang,Yogyakarta,Budaya,4.4,45,44
+125,Alun-alun Utara Keraton Yogyakarta,Yogyakarta,Budaya,4.6,60,46
+128,Gumuk Pasir Parangkusumo,Yogyakarta,Taman Hiburan,4.5,90,45
+129,Bukit Lintang Sewu,Yogyakarta,Taman Hiburan,4.5,60,45
+130,Studio Alam Gamplong,Yogyakarta,Taman Hiburan,4.4,120,44
+131,Watu Lumbung,Yogyakarta,Cagar Alam,4.3,30,43
+132,Air Terjun Kedung Pedut,Yogyakarta,Cagar Alam,4.5,60,45
+133,Puncak Kebun Buah Mangunan,Yogyakarta,Taman Hiburan,4.6,90,46
+134,Desa Wisata Gamplong,Yogyakarta,Taman Hiburan,4.4,60,44
+136,Grojogan Watu Purbo Bangunrejo,Yogyakarta,Taman Hiburan,4.5,90,45
+137,Wisata Alam Kalibiru,Yogyakarta,Cagar Alam,4.4,90,44
+138,Jogja Exotarium,Yogyakarta,Taman Hiburan,4.4,120,44
+139,Puncak Gunung Api Purba - Nglanggeran,Yogyakarta,Cagar Alam,4.7,60,47
+140,Bendung Lepen,Yogyakarta,Taman Hiburan,4.6,60,46
+141,Bunker Kaliadem Merapi,Yogyakarta,Cagar Alam,4.5,45,45
+142,Ledok Sambi,Yogyakarta,Cagar Alam,4.6,150,46
+143,Seribu Batu Songgo Langit,Yogyakarta,Cagar Alam,4.6,90,46
+145,Desa Wisata Rumah Domes/Teletubbies,Yogyakarta,Taman Hiburan,4.1,60,41
+148,Goa Rancang Kencono,Yogyakarta,Cagar Alam,4.3,30,43
+149,Goa Cerme,Yogyakarta,Cagar Alam,4.4,90,44
+151,Desa Wisata Kelor,Yogyakarta,Taman Hiburan,4.4,90,44
+152,Pantai Patihan,Yogyakarta,Bahari,4.1,45,41
+161,"Bukit Paralayang, Watugupit",Yogyakarta,Cagar Alam,4.7,90,47
+163,Watu Mabur Mangunan,Yogyakarta,Cagar Alam,4.5,60,45
+164,Pintoe Langit Dahromo,Yogyakarta,Cagar Alam,4.4,60,44
+165,Green Village Gedangsari,Yogyakarta,Taman Hiburan,4.2,60,42
+167,Geoforest Watu Payung Turunan,Yogyakarta,Cagar Alam,4.5,60,45
+168,Pantai Timang,Yogyakarta,Bahari,4.7,90,47
+169,Puncak Segoro,Yogyakarta,Cagar Alam,4.2,90,42
+170,Candi Borobudur,Yogyakarta,Budaya,4.7,120,47
+171,Candi Ijo,Yogyakarta,Budaya,4.6,60,46
+174,Pasar Beringharjo,Yogyakarta,Pusat Perbelanjaan,4.5,60,45
+175,Museum Ullen Sentalu,Yogyakarta,Budaya,4.7,120,47
+176,Museum Gunung Merapi,Yogyakarta,Budaya,4.4,60,44
+179,Candi Ratu Boko,Yogyakarta,Budaya,4.6,90,46
+182,Hutan Mangrove Kulon Progo,Yogyakarta,Bahari,4.1,120,41
+184,Pantai Sepanjang,Yogyakarta,Bahari,4.4,120,44
+190,Pantai Samas,Yogyakarta,Bahari,4.0,45,40
+201,Pantai Kesirat,Yogyakarta,Bahari,4.6,90,46
+206,Wisata Kaliurang,Yogyakarta,Cagar Alam,4.4,60,44
+207,Heha Sky View,Yogyakarta,Taman Hiburan,4.4,120,44
+208,Taman Sungai Mudal,Yogyakarta,Cagar Alam,4.6,150,46
+214,Trans Studio Bandung,Bandung,Taman Hiburan,4.5,240,45
+215,Taman Hutan Raya Ir. H. Djuanda,Bandung,Cagar Alam,4.5,90,45
+217,Kebun Binatang Bandung,Bandung,Cagar Alam,4.0,180,40
+222,Museum Konferensi Asia Afrika,Bandung,Budaya,4.6,60,46
+224,Dago Dreampark,Bandung,Taman Hiburan,4.2,150,42
+225,Orchid Forest Cikole,Bandung,Taman Hiburan,4.6,150,46
+226,Kawasan Punclut,Bandung,Taman Hiburan,4.4,120,44
+227,Alun-Alun Kota Bandung,Bandung,Taman Hiburan,4.6,60,46
+229,Rabbit Town,Bandung,Taman Hiburan,4.0,90,40
+231,The Great Asia Africa,Bandung,Taman Hiburan,4.4,180,44
+234,Amazing Art World,Bandung,Budaya,4.5,45,45
+235,Gua Belanda,Bandung,Cagar Alam,4.4,45,44
+236,Taman Balai Kota Bandung,Bandung,Taman Hiburan,4.6,45,46
+239,Lembang Park & Zoo,Bandung,Cagar Alam,4.5,210,45
+240,Taman Lalu Lintas Ade Irma Suryani Nasution,Bandung,Taman Hiburan,4.4,60,44
+241,Lawangwangi Creative Space,Bandung,Taman Hiburan,4.4,120,44
+245,Jendela Alam,Bandung,Taman Hiburan,4.4,150,44
+246,Curug Tilu Leuwi Opat,Bandung,Cagar Alam,4.4,120,44
+249,Upside Down World Bandung,Bandung,Taman Hiburan,4.0,30,40
+252,Kampoeng Tulip,Bandung,Taman Hiburan,3.8,60,38
+254,Teras Cikapundung BBWS,Bandung,Taman Hiburan,4.3,60,43
+255,Museum Barli,Bandung,Budaya,4.4,180,44
+259,Monumen Perjuangan Rakyat Jawa Barat,Bandung,Budaya,4.5,45,45
+263,Curug Batu Templek,Bandung,Cagar Alam,4.1,90,41
+265,Museum Mandala Wangsit Siliwangi,Bandung,Budaya,4.4,60,44
+268,Sudut Pandang Bandung,Bandung,Taman Hiburan,4.6,150,46
+271,Taman Vanda,Bandung,Taman Hiburan,4.3,45,43
+272,Taman Budaya Jawa Barat,Bandung,Budaya,4.3,120,43
+273,Curug Bugbrug,Bandung,Cagar Alam,4.3,120,43
+275,Curug Cipanas,Bandung,Cagar Alam,3.9,180,39
+276,Taman Jomblo,Bandung,Taman Hiburan,4.1,30,41
+282,Curug Cilengkrang,Bandung,Cagar Alam,4.0,60,40
+285,Taman Sejarah Bandung,Bandung,Budaya,4.6,45,46
+294,Taman Film,Bandung,Budaya,4.3,90,43
+297,Mountain View Golf Club,Bandung,Cagar Alam,4.4,120,44
+299,Sendang Geulis Kahuripan,Bandung,Cagar Alam,4.3,120,43
+301,Lereng Anteng Panoramic Coffee Place,Bandung,Cagar Alam,4.4,150,44
+310,Taman Bunga Cihideung,Bandung,Cagar Alam,4.1,45,41
+311,The Lodge Maribaya,Bandung,Cagar Alam,4.3,150,43
+312,Taman Hutan Raya Ir. H. Juanda,Bandung,Cagar Alam,4.5,90,45
+313,Taman Begonia,Bandung,Cagar Alam,4.4,90,44
+314,Tafso Barn,Bandung,Cagar Alam,4.2,180,42
+317,Curug Cimahi,Bandung,Cagar Alam,4.6,30,46
+320,Pemandian Air Panas Cimanggu,Bandung,Cagar Alam,3.9,60,39
+323,Kebun Tanaman Obat Sari Alam,Bandung,Cagar Alam,4.9,90,49
+324,Happyfarm Ciwidey,Bandung,Cagar Alam,4.2,90,42
+328,Gua Pawon,Bandung,Cagar Alam,4.5,90,45
+329,Bukit Gantole Cililin,Bandung,Cagar Alam,4.4,45,44
+331,Kyotoku Floating Market,Bandung,Budaya,4.5,150,45
+332,Rainbow Garden,Bandung,Cagar Alam,4.6,90,46
+337,Kampung Pelangi,Semarang,Taman Hiburan,4.3,30,43
+340,Desa Wisata Lembah Kalipancur,Semarang,Taman Hiburan,3.9,90,39
+342,Taman Kasmaran,Semarang,Taman Hiburan,4.5,90,45
+346,Indonesia Kaya Park,Semarang,Taman Hiburan,4.6,45,46
+347,Taman Pandanaran,Semarang,Taman Hiburan,4.4,45,44
+349,Wisata Mangrove Tapak,Semarang,Cagar Alam,4.3,90,43
+350,Pantai Cipta,Semarang,Bahari,4.0,90,40
+354,Semarang Contemporary Art Gallery,Semarang,Budaya,4.6,90,46
+356,Saloka Theme Park,Semarang,Taman Hiburan,4.4,180,44
+357,Wisata Alam Wana Wisata Penggaron,Semarang,Cagar Alam,4.1,45,41
+359,Taman Bunga Celosia,Semarang,Cagar Alam,4.3,90,43
+364,Water Blaster Bukit Candi Golf,Semarang,Taman Hiburan,4.2,60,42
+366,Tirto Argo Siwarak,Semarang,Taman Hiburan,4.4,150,44
+369,Monumen Palagan Ambarawa,Semarang,Budaya,4.4,20,44
+370,Benteng Pendem,Semarang,Budaya,4.2,60,42
+371,Wisata Eling Bening,Semarang,Cagar Alam,4.3,90,43
+373,Museum Kereta Ambarawa,Semarang,Budaya,4.5,60,45
+375,Kota Lama Semarang,Semarang,Budaya,4.7,90,47
+376,Semarang Chinatown,Semarang,Budaya,4.5,30,45
+378,Jembatan Biru Ambarawa,Semarang,Taman Hiburan,4.2,60,42
+382,Kampoeng Kopi Banaran,Semarang,Taman Hiburan,4.3,90,43
+383,Taman Tabanas,Semarang,Taman Hiburan,4.4,60,44
+384,Kampung Tematik Jawi,Semarang,Budaya,4.5,90,45
+385,Kampung Batik Gedong Semarang,Semarang,Budaya,4.4,45,44
+387,Obyek Wisata Goa Kreo,Semarang,Cagar Alam,4.3,60,43
+389,Brown Canyon,Semarang,Cagar Alam,4.2,30,42
+390,Durian Gardens and Tourism Education Watu Simbar,Semarang,Cagar Alam,4.1,45,41
+391,Flower Farm Setiya Aji,Semarang,Cagar Alam,4.1,45,41
+392,Ekowisata Mangrove Wonorejo,Surabaya,Cagar Alam,4.3,60,43
+393,Taman Harmoni Keputih,Surabaya,Cagar Alam,4.4,60,44
+394,Air Mancur Menari,Surabaya,Taman Hiburan,4.4,45,44
+396,Monumen Kapal Selam,Surabaya,Budaya,4.4,30,44
+397,Taman Kunang-Kunang,Surabaya,Taman Hiburan,4.4,45,44
+398,Taman Buah Surabaya,Surabaya,Taman Hiburan,4.1,30,41
+399,Taman Pelangi,Surabaya,Taman Hiburan,4.5,20,45
+400,Hutan Bambu Keputih,Surabaya,Cagar Alam,4.3,25,43
+402,Food Junction Grand Pakuwon,Surabaya,Pusat Perbelanjaan,4.5,120,45
+403,Taman Barunawati,Surabaya,Taman Hiburan,4.2,30,42
+404,Kenjeran Park,Surabaya,Taman Hiburan,4.2,120,42
+406,Kebun Bibit Wonorejo,Surabaya,Cagar Alam,4.4,30,44
+407,Taman Ekspresi Dan Perpustakaan,Surabaya,Taman Hiburan,4.5,45,45
+408,Kebun Binatang Surabaya,Surabaya,Cagar Alam,4.3,180,43
+409,Rumah Batik,Surabaya,Budaya,4.5,15,45
+410,Ciputra Waterpark,Surabaya,Taman Hiburan,4.3,90,43
+414,Jembatan Merah,Surabaya,Budaya,4.5,30,45
+415,Museum De Javasche Bank,Surabaya,Budaya,4.6,60,46
+419,Monumen Tugu Pahlawan,Surabaya,Budaya,4.7,30,47
+420,Surabaya Museum (Gedung Siola),Surabaya,Budaya,4.5,45,45
+422,Monumen Jalesveva Jayamahe,Surabaya,Budaya,4.6,15,46
+423,Patung Sura dan Buaya,Surabaya,Budaya,4.6,30,46
+424,Pantai Ria Kenjeran,Surabaya,Bahari,4.2,45,42
+426,Balai Kota Surabaya,Surabaya,Budaya,4.7,60,47
+428,Monumen Bambu Runcing Surabaya,Surabaya,Budaya,4.6,15,46
+429,House of Sampoerna,Surabaya,Budaya,4.6,30,46
+430,Atlantis Land Surabaya,Surabaya,Taman Hiburan,4.4,120,44
+432,Taman Mundu,Surabaya,Taman Hiburan,4.4,30,44
+433,Museum Mpu Tantular,Surabaya,Budaya,4.4,45,44
+435,Taman Air Mancur Menari Kenjeran,Surabaya,Taman Hiburan,4.4,45,44
