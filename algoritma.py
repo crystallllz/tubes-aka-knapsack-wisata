@@ -39,13 +39,6 @@ def _bangun_tabel_dp(weights, values, W):
     return dp
 
 
-def knapsack_iteratif(weights, values, W):
-    """DP bottom-up. Kompleksitas waktu Theta(n * W)."""
-    dp = _bangun_tabel_dp(weights, values, W)
-    n = len(weights)
-    return dp[n][W]
-
-
 def knapsack_iteratif_detail(weights, values, W):
     """DP bottom-up beserta daftar indeks item terpilih. Kompleksitas waktu Theta(n * W)."""
     dp = _bangun_tabel_dp(weights, values, W)
