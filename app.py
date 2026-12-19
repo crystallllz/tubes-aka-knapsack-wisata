@@ -85,9 +85,9 @@ with st.container(border=True):
         ["Data asli", "Terbaik (semua item > W)", "Terburuk (semua item muat)"],
     )
     d1, d2, d3, d4, d5 = st.columns([1, 1, 1, 1.2, 1])
-    n_awal = d1.number_input("n awal", 1, 10000, 1)
-    n_akhir = d2.number_input("n akhir", 1, 10000, 25)
-    n_step = d3.number_input("Step", 1, 5000, 1)
+    n_awal = d1.number_input("n awal", 1, 100000, 1)
+    n_akhir = d2.number_input("n akhir", 1, 100000, 25)
+    n_step = d3.number_input("Step", 1, 50000, 1)
     log_y = d4.toggle("Sumbu Y skala log", value=True)
     jalan = d5.button("▶ Jalankan", type="primary", use_container_width=True)
 
