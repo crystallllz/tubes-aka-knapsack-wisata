@@ -8,7 +8,6 @@ import matplotlib.pyplot as plt
 
 from algoritma import (
     load_data,
-    knapsack_iteratif,
     knapsack_rekursif,
     knapsack_iteratif_detail,
 )
@@ -32,7 +31,7 @@ div[data-testid="stVerticalBlockBorderWrapper"] {{background:#fff; border-radius
   box-shadow: 0 1px 6px rgba(0,0,0,.06); border-left:6px solid {TEAL};}}
 .kpi.o {{border-left-color:{ORANGE};}} .kpi.g {{border-left-color:#6B7280;}}
 .kpi small {{color:#6B7280; text-transform:uppercase; letter-spacing:.05em; font-size:.7rem;}}
-.kpi div {{font-size:1.5rem; font-weight:700;}}
+.kpi div {{font-size:1.5rem; font-weight:700; color:#1F2937;}}
 .chip {{display:inline-block; background:#E6F2F0; color:{TEAL}; padding:4px 12px;
   border-radius:999px; margin:0 6px 6px 0; font-size:.82rem; font-weight:600;}}
 </style>
@@ -121,7 +120,7 @@ if jalan:
         nilai_maks = None
 
         if pakai_it:
-            h_it, t_it = ukur(lambda: knapsack_iteratif(w, v, int(W)))
+            h_it, t_it = ukur(lambda: knapsack_iteratif_detail(w, v, int(W))[0])
             r["Iteratif (ms)"] = t_it * 1000
             nilai_maks = h_it
 
